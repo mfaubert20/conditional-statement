@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+     let number1 = prompt("Enter your first number: ");
+    number1 = parseInt(number1);
+    if (isNaN(number1)) {
+        console.log("The first number is not a real number");
+    } 
+    else {
+        let operatorChoice = prompt("Choose one of these operators: +, -, *, /");
+
+    if (!["+", "-", "*", "/"].includes(operatorChoice)) {
+        console.log("Invalid operator choice");
+    } 
+    else {
+        let number2 = prompt("Enter your second number: ");
+        number2 = parseInt(number2);
+        if (isNaN(number2)) {
+            console.log("The second number is not a real number");
+        } 
+        else {
+            let result;
+
+           
+            if (operatorChoice === "+") {
+                result = number1 + number2;
+            } else if (operatorChoice === "-") {
+                result = number1 - number2;
+            } else if (operatorChoice === "*") {
+                result = number1 * number2;
+            } else if (operatorChoice === "/") {
+                result = number1 / number2;
+            }
+
+            console.log("Result: " + result);
+        }
+    }
+}
+  
+    </script>
+</body>
+</html>
